@@ -1,0 +1,785 @@
+@charset "utf-8";
+
+*, *::before, *::after {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    padding: 0;
+    font-family: 'Poppins', sans-serif;
+    font-size: 16px;
+    line-height: 1.5;
+    background-color: #ffffff;
+}
+
+h2 {
+    font-size: 1.4rem;
+}
+
+img {
+    vertical-align:bottom;
+}
+
+ul, li {
+    margin: 0;
+    padding: 0;
+    text-decoration: none;
+    list-style: none;
+    color: black;
+}
+
+a {
+    text-decoration: none;
+    list-style: none;
+    color: black;    
+}
+
+/*ヘッダーエリア*/
+header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    height: 100px;
+    padding: 0 100px;
+    margin-bottom: 0;
+    border-bottom: 1px solid #dedede;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.service-name {
+    font-weight: 600;
+    font-size: 1.1rem;
+    color: #FF553C;
+    margin-left: 0;
+}
+
+.header-container {
+    display: flex;
+    gap: 30px;
+    margin-right: 0;
+    align-items: center;
+}
+
+.login-btn{
+    color: black;
+    font-size: 1.0rem;
+    text-decoration: none;
+    padding: 10px 0;
+}
+
+.signup-btn {
+    background-color: #FF553C;
+    color: #ffffff;
+    font-size: 1.0rem;
+    text-decoration: none;
+    padding: 16px 24px;
+}
+
+/*ヒーローエリア*/
+.hero-area {
+    margin-top: 0;
+    padding: 0 100px;
+    aspect-ratio: 1366/770;
+    background-image: url(images/hero-img.jpg);
+    background-size: 100% auto;
+    background-repeat: no-repeat;
+    background-position: center center;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.hero-area-inbox {
+    width: auto;
+    align-items: center;
+}
+
+.hero-text {
+    font-size: 5rem;
+    font-weight: 600;
+    color: black;
+    padding-left: 0;
+    margin-bottom: 15px;
+    max-width: 50%;
+}
+
+.hero-ex {
+    font-size: 1rem;
+    font-weight: 300;
+    color: black;
+    padding-left: 0;
+    max-width: 40%;
+}
+
+/*コンテンツエリア（記事&サイドバー）*/
+.content-wrapper {
+    display: flex;
+    flex-direction: row;
+    align-items: flex-start;
+    gap: 60px;
+    padding: 60px 100px 0 100px;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+/*記事デザイン*/
+.article-area {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    margin-bottom: 15%;
+    flex: 3;
+}
+
+.article-area h2 {
+    width: 100%;
+    margin-top: 0;
+}
+
+.article-card {
+    width: calc((100% - 20px * 1) / 2);
+    box-sizing:  border-box;
+}
+
+.card-imgframe {
+    width: auto;
+}
+
+.card-imgframe img {
+    width: 100%;
+}
+
+.card-meta {
+    display: flex;
+    align-items: center;
+    margin: 20px 0;
+}
+
+.card-category {
+    color: #FF553C;
+    font-weight: 600;
+}
+
+.card-category::after {
+    content: "|";
+    margin: 0 10px;
+    color: #FF553C;
+    font-weight: 200;
+}
+
+.article-detail-title .card-category::after {
+    content: none;
+    margin: 0 10px;
+    color: #FF553C;
+    font-weight: 200;
+}
+
+.card-meta time {
+    color: #FF553C;
+    font-weight: 200;
+}
+
+.card-titletext {
+    font-weight: 400;
+    font-size: 1.3rem;
+    margin: 10px 0;
+}
+
+.card-description {
+    font-weight: 200;
+    font-size: 1rem;
+    margin: 10px 0;
+}
+
+/*サイドバーエリア*/
+.sidebar {
+    flex: 1;
+}
+
+.sidebar h2 {
+    margin-top: 0;
+}
+
+.side-article li {
+    border-bottom: 1px solid #e0e0e0;
+    padding: 15px 0;
+}
+
+.side-article li:last-child {
+    border-bottom: none;
+    margin-bottom: 15px;
+}
+
+.side-lookmore ul {
+    display: flex;
+}
+
+.side-lookmore ul li {
+    color: #757575;
+    border: 0.5px solid #dedede;
+    padding: 8px 12px;
+    margin-right: 24px;
+}
+
+/*フッターエリア*/
+footer {
+    padding: 0 100px;
+    background-color: #121212;
+}
+
+.inner-block {
+    padding: 5% 0;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 40px;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.company {
+    flex: 5;
+    margin-right: 40px;
+}
+
+.company-name, .footer-title {
+    color: #ffffff;
+    font-size: 1.0rem;
+}
+
+.information {
+    flex: 4;
+    margin: 0 10px;
+}
+
+.follow-us {
+    flex: 2;
+    margin: 0 10px;
+}
+
+.app-download {
+    flex: 2;
+}
+
+.address {
+    color: #ffffff80;
+    font-weight: 200;
+    line-height: 1.5;
+    padding-bottom: 10px;
+    margin: 10px 0;
+    border-bottom: 0.5px solid #ffffff80;
+}
+
+.footer-menu-list {
+    display: grid; 
+    grid-template-columns: 180px auto;
+    gap: 1.5em 0;
+    margin-top: 20px;
+}
+
+.footer-info-list {
+    margin-top: 20px;
+}
+
+.footer-info-list li {
+    margin-bottom: 1.5em; 
+}
+
+.footer-menu-list a {
+    display: inline-block;
+    color: #ffffff80;
+    font-weight: 200;
+    line-height: 1.0;     
+    white-space: nowrap;
+}
+
+.footer-info-list a {
+    display: inline-block;
+    color: #ffffff80;
+    font-weight: 200;
+    line-height: 1.2; 
+}
+
+.app-download .footer-imgframe img {
+    width: 100%;
+    max-width: 140px;
+    height: auto;
+    display: block;
+}
+
+.app-download .footer-imgframe img {
+    margin-bottom: 15px;
+}
+
+.copyright {
+    color: #ffffff80;
+    text-align: center;
+    font-weight: 200;
+    font-size: 0.6rem;
+    padding-bottom: 10px;
+}
+
+/*記事詳細エリア*/
+.article-detail-area {
+    flex-wrap: wrap;
+    gap: 20px;
+    margin-bottom: 15%;
+    flex: 3;
+}
+
+.article-detail-sidebar {
+    flex: 1;
+}
+
+.article-header {
+    display: flex;
+    padding: 5% 0;
+    align-items: center;
+}
+
+.article-header .author-profile {
+    margin-bottom: 0;
+}
+
+.article-header .article-info {
+    margin-left: 3%;
+}
+
+.article-info .article-writer-name {
+    font-weight: 300;
+    font-size: 0.9rem;
+}
+
+.article-info time {
+    font-weight: 200;
+    font-size: 0.9rem;
+    color: #FF553C;
+}
+
+.sns-icons-area {
+    margin-left: auto;
+}
+
+.sns-icons-area ul {
+    display: flex;
+    gap: 10px;
+}
+
+.sns-icons-area li {
+    transform: scale(1.0);
+}
+
+.article-detail-top-image figure {
+    margin: 0;
+    padding: 0;
+}
+
+.article-detail-top-image img {
+    width: 100%;
+    height: auto;
+    margin-top: 5%;
+    aspect-ratio: 16 / 9;
+    object-fit: cover;
+}
+
+.article-detail-top-image figcaption {
+    color: #757575;
+    text-align: center;
+    margin-bottom: 5%;
+}
+
+.article-detail-body {
+    color: #757575;
+    font-weight: 300;
+}
+
+.article-detail-body .article-detail-sub-title {
+    color: #000;
+    font-weight: 600;
+}
+
+.article-images-in-para {
+    display: flex;
+    align-items: flex-start;
+    margin: 1.5% 0;
+    gap: 1.5%;
+}
+
+.article-images-in-para figure {
+    margin: 0;
+    padding: 0;
+    width: calc((100% - 1.5%) / 2);
+    overflow: hidden;
+}
+
+.article-images-in-para figure img {
+    display: block;
+    width: 100%;
+    height: auto;
+    object-fit: cover;
+}
+
+.article-images-in-para .para-img-frame-food img {
+    aspect-ratio: 1 / 1;
+    transform: scale(1.0) translate(0%, 0%);
+}
+
+.article-images-in-para .para-img-frame-bicycle img {
+    aspect-ratio: 16 / 9;
+    transform: scale(1.0) translate(0%, 0%);
+}
+
+.article-detail-paragraph_1 {
+    margin-bottom: 30px;
+}
+
+.article-detail-paragraph_2 {
+    margin-bottom: 40px;
+}
+
+.article-detail-paragraph_3 {
+    margin-bottom: 30px;
+}
+
+.article-detail-paragraph_4 {
+    margin-bottom: 30px;
+}
+
+.article-detail-paragraph_5 {
+    margin-bottom: 30px;
+}
+
+.article-detail-paragraph_6 {
+    margin-bottom: 30px;
+}
+
+.article-category {
+    margin-bottom: 45px;
+}
+
+.article-category .article-category-detail {
+    color: #757575;
+    border: 0.5px solid #dedede;
+    padding: 8px 12px;
+}
+
+/*関連記事エリア*/
+.related-articles-frame {
+    display: flex;
+    gap: 20px;
+}
+
+.related-articles-frame .article-card {
+    width: calc((100% - 1.5%) / 2);
+}
+
+
+/*新着記事エリア画像編集*/
+.new-articles {
+    width: auto;
+}
+
+.side-article-card {
+    width: auto;
+    margin-bottom: 30px;
+}
+
+.card-imgframe {
+    width: auto;
+}
+
+.card-imgframe img {
+    width: 100%;
+}
+
+.side-article-card .oldlady-photo {
+    width: 100%;
+    height: auto;
+    aspect-ratio: 16 / 9;
+    transform: scale(1.0) translate(0%, 0%);
+    object-fit: cover;
+}
+
+.side-article-card .travel-groupphoto {
+    width: 100%;
+    height: auto;
+    aspect-ratio: 16 / 9;
+    transform: scale(1.0) translate(0%, 0%);
+    object-fit: cover;
+}
+
+.side-article-card .travel-couplephoto {
+    width: 100%;
+    height: auto;
+    aspect-ratio: 16 / 9;
+    transform: scale(1.0) translate(0%, 0%);
+    object-fit: cover;
+}
+
+.new-articles .card-titletext {
+    font-size: 0.9rem;
+    font-weight: 300;
+}
+
+.new-articles .card-meta {
+    display: flex;
+    align-items: center;
+    font-size: 0.8rem;
+    margin: 15px 0;
+}
+
+.new-articles .card-category {
+    color: #FF553C;
+    font-weight: 500;
+}
+
+.new-articles .card-category::after {
+    content: "|";
+    margin: 0 10px;
+    color: #FF553C;
+    font-weight: 300;
+}
+
+.new-articles .card-meta time {
+    color: #FF553C;
+    font-weight: 300;
+}
+
+
+/*投稿者エリア*/
+.author-list {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.author-profile {
+    gap: 15px;
+    margin-bottom: 15px;
+    display: flex;
+    align-items: center;
+}
+
+.author-profile figure {
+    margin: 0;
+    padding: 0;
+    width: 60px;
+    height: 60px;
+    border-radius: 50%;
+    overflow: hidden;
+    position: relative;
+    flex-shrink: 0;
+}
+
+.author-profile figure img {
+    position: absolute;
+    width: auto;
+}
+
+.author-profile figure .andrea-wise {
+    height: 216%;
+    top: -31%;
+    left: -127%;
+}
+
+.author-profile figure .karen-smith {
+    height: 216%;
+    top: -16.6%;
+    left: -49.2%;
+}
+
+.author-profile figure .samantha-william {
+    height: 400%;
+    top: -40%;
+    left: -79%;
+}
+
+.author-profile figure .renata-hope {
+    height: 341.6%;
+    top: -40%;
+    left: -237.5%;
+}
+
+.author-profile figure .angela-saunder {
+    height: 266.6%;
+    top: -29.1%;
+    left: -35.8%;
+}
+
+@media screen and (max-width: 1120px) {
+    .hero-text {
+        font-size: 2.5rem;
+        font-weight: 500;
+        margin-bottom: 10px;
+        max-width: 50%;
+    } 
+}
+
+@media screen and (max-width: 768px) {
+    body {
+        font-size: 10.5px;
+        line-height: 1.1;
+    }
+    
+    h2 {
+        font-size: 1.2rem;
+    }
+
+    img {
+        vertical-align:bottom;
+    }
+
+    header {
+        height: 80px;
+        width: 100%;
+        padding: 0 30px;
+        font-size: 20px;
+        max-width: none;
+        margin: auto;
+    }
+
+    .service-name {
+        font-weight: 500;
+        font-size: 0.9rem;
+        color: #FF553C;
+        margin-left: 0;
+    }
+
+    .header-container {
+        display: flex;
+        gap: 10%;
+        margin-right: 0;
+        align-items: center;
+    }
+
+    .login-btn {
+        color: #000;
+        font-size: 0.8rem;
+        text-decoration: none;
+        padding: 0;
+    }
+
+    .signup-btn {
+        background-color: #FF553C;
+        color: #ffffff;
+        font-size: 0.8rem;
+        text-decoration: none;
+        padding: 5% 6%;
+        font-weight: 400;
+        text-align: center;
+    }
+
+    .hero-area {
+        margin-top: 0;
+        padding: 0 30px;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+    }
+
+    .hero-area-inbox {
+        width: auto;
+        align-items: center;
+    }
+
+    .hero-text {
+        font-size: 1.8rem;
+        font-weight: 500;
+        margin-bottom: 10px;
+        max-width: 75%;
+    }
+
+    .hero-ex {
+        font-size: 0.5rem;
+        font-weight: 300;
+        max-width: 75%;
+    }
+
+    .content-wrapper {
+        display: flex;
+        flex-direction: column;
+        width: 100%;
+        gap: 0;
+        padding: 30px 30px 0 30px;
+        max-width: none;
+        margin: auto;
+    }
+
+    .article-area {
+        width: 100%;
+        display: flex;
+        flex-direction: column;
+        gap: 15px;
+        margin-bottom: 10%;
+        flex: none;
+    }
+
+    .article-card {
+        width: auto;
+        box-sizing:  border-box;
+    }
+
+    .card-titletext {
+        font-weight: 400;
+        font-size: 1.1rem;
+        margin: 10px 0;
+    }
+
+    .sidebar {
+        flex: none;
+        margin-bottom: 60px;
+    }
+
+    footer {
+        width: 100%;
+        padding: 30px;
+    }
+
+    .inner-block {
+        padding: 5% 0;
+        display: flex;
+        flex-direction: column;
+        flex-wrap: wrap;
+        gap: 0;
+        max-width: none;
+        margin: 0;
+    }
+
+    .company {
+        flex: none;
+        margin-right: none;
+        margin-bottom: 30px;
+    }
+
+    .information {
+        flex: none;
+        margin: 0 0 30px 0;
+    }
+
+    .follow-us {
+        flex: none;
+        margin: 0 0 30px 0;
+    }
+
+    .app-download {
+        flex: none;
+    }
+
+    .app-download .footer-imgframe img {
+        margin-bottom: 10px;
+    }
+
+    .article-detail-body {
+        font-size: 1.0rem;
+        line-height: 1.3;
+    }
+
+    .article-detail-top-image figcaption {
+        font-size: 0.8rem;
+        margin-top: 5px;
+    }
+
+}
+
+
